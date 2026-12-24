@@ -1,0 +1,10 @@
+Search summary, 24 December 2026 (nice -n 10, shared CPU).
+
+CP-SAT (search_cp.py encoding: edge variables + witness variable
+per 8-set/vertex), target <=63 edges: OPTIMAL/FEASIBLE in ~15 s;
+the 63-edge graph is witness.json.
+Target <=62: UNKNOWN after 1700 s (degree-ordering symmetry,
+hint from the 63-edge graph). Targets 61: UNKNOWN after 90 s.
+Annealing on the complement (29 edges, i.e. 62-edge G) repeatedly
+reached exactly 1 bad 8-set, never 0. No infeasibility is claimed:
+f(14,6) <= 62 remains open here.

@@ -1,0 +1,7 @@
+witness: n=14 k=6 edges=63 bad 8-sets=0
+averaging lower bound: ceil(14*50/12) = 59
+negative control empty graph: edges=0 bad 8-sets=3003 rejected=True
+negative control 63-edge witness minus one edge: edges=62 bad 8-sets=1 rejected=True
+negative control cycle C14: edges=14 bad 8-sets=3003 rejected=True
+negative control complete bipartite K7,7 (49 edges): edges=49 bad 8-sets=2695 rejected=True
+ALL CHECKS PASS
