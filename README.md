@@ -1,5 +1,9 @@
 # Erdős Problem #614 — bounds 59 ≤ f(14,6) ≤ 63
 
+## Correction / follow-up (2026-12-25)
+
+Correction / follow-up (2026-12-25, review): the small-value table of Zenodo record 25072443 (Shmalo, 10 December 2026, 'Erdos Problem 614 for fixed k: orders of growth, the case k=5, and small values') was re-checked on 25 December 2026. Its abstract states that f(n,k) is computed exactly for small n, but the table itself is inside the PDF (erdos614.pdf) and was not accessible in text form through search or the record page, so we still cannot confirm or exclude that f(14,6) is already determined there. The bounds 59 <= f(14,6) <= 63 below are correct as verified; any novelty is subject to that table.
+
 Erdős Problem #614 asks to determine f(n,k), the least number of
 edges in an n-vertex graph in which every k+2 vertices induce a
 subgraph with maximum degree at least k. Exact values are known for
